@@ -1,7 +1,7 @@
 **Niečo mi nefunguje**
 *Ak vám niečo nefunguje / máte technické problémy s Discordom - tu je list vecí, ktoré skontrolovať / spraviť:*
 Slovníček pojmov:
-- **User Area: ** Panel vľavo dole, máte tam tlačítka `mute`/`deafen`/`user settings` | ak ste v zvukovom chate tak aj tlačítka `video`/`screen`/`disconnect`
+- **User Area:** Panel vľavo dole, máte tam tlačítka `mute`/`deafen`/`user settings` | ak ste v zvukovom chate tak aj tlačítka `video`/`screen`/`disconnect`
 
 1. Nikoho nepočujem - skontrolujte si v User Area, či máte zelený nápis `Video Connected` alebo `Voice Connected`:
 *Taký nápis tam nemám, mám tam:*
