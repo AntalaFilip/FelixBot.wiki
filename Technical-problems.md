@@ -3,6 +3,7 @@
 Slovníček pojmov:
 - **User Area:** Panel vľavo dole, máte tam tlačítka `mute`/`deafen`/`user settings` | ak ste v zvukovom chate tak aj tlačítka `video`/`screen`/`disconnect`
 
+
 1. Nikoho nepočujem - skontrolujte si v User Area, či máte zelený nápis `Video Connected` alebo `Voice Connected`:
 *Taký nápis tam nemám, mám tam:*
   a, `Disconnected`: s najväcšiou pravdepodobnosťou máte problémy s internetom (výpadok a pod.), skontrolujte si internetové pripojenie
