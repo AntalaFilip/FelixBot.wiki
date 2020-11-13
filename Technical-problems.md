@@ -5,8 +5,7 @@ Slovníček pojmov:
 
 
 > Nikoho nepočujem - skontrolujte si v User Area, či máte zelený nápis `Video Connected` alebo `Voice Connected`:
- > >Taký nápis tam nemám, mám tam:*
-  a, `Disconnected`: s najväcšiou pravdepodobnosťou máte problémy s internetom (výpadok a pod.), skontrolujte si internetové pripojenie
-  b, `RTC Connecting`: skúste sa odpojiť/pripojiť, ak sa nič nestane reštartujte si počítač. To by malo problém vyriešiť. Ak sa vám tento problém stáva často, táto stránka: 
-  https://test.webrtc.org/ vám pomôže nájsť problémy.
+ > > Taký nápis tam nemám, mám tam:*
+  > > > a, `Disconnected`: s najväcšiou pravdepodobnosťou máte problémy s internetom (výpadok a pod.), skontrolujte si internetové pripojenie
+  > > > b, `RTC Connecting`: skúste sa odpojiť/pripojiť, ak sa nič nestane reštartujte si počítač. To by malo problém vyriešiť. Ak sa vám tento problém stáva často, táto stránka: https://test.webrtc.org/ vám pomôže nájsť problémy.
 *Mám tam taký nápis, ale aj tak nikoho nepočujem
